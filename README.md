@@ -1,4 +1,4 @@
-# Locust Load Tests — Weather API
+# Locust Load Tests - Weather API
 
 Нагрузочное тестирование REST API OpenWeatherMap с помощью Locust.
 Реализованы сценарии нормальной нагрузки и стресс-теста с анализом метрик производительности.
@@ -19,10 +19,10 @@
 
 ## Собираемые метрики
 
-- RPS (Requests Per Second) — пропускная способность
-- Average response time — средняя задержка
-- p50, p95, p99 — процентили задержек
-- Failure rate — процент ошибок под нагрузкой
+- RPS (Requests Per Second) - пропускная способность
+- Average response time - средняя задержка
+- p50, p95, p99 - процентили задержек
+- Failure rate - процент ошибок под нагрузкой
 
 ---
 
